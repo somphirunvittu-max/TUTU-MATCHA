@@ -1,0 +1,62 @@
+:root {
+    --text-dark: #1a1a1a;
+    --soft-gray: #f9f9f9;
+    --matcha-green: #4b5d44; /* A more natural, earthy green */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    background-color: white;
+}
+
+h1, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+.promo-bar {
+    background-color: var(--soft-gray);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.promo-bar a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+.navbar {
+    background: rgb(46, 177, 81);
+    padding: 20px 0;
+}
+
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(225, 100, 100, 0.2), rgba(255,255,255,0.2)), 
+                url('https://images.unsplash.com/photo-1546852199-217e714ab95d?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+}
+
+#hero-title {
+    font-size: 4rem;
+    font-weight: 300;
+}
+
+.product-item img {
+    transition: filter 0.5s ease;
+    cursor: pointer;
+}
+
+.product-item img:hover {
+    filter: brightness(0.9);
+}
+
+.btn-outline-dark {
+    border-radius: 0; /* Square buttons look more expensive */
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}

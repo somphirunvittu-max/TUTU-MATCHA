@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TuTu Matcha | Premium Japanese Tea</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="promo-bar text-center p-2">
+        <span id="promo-text">Free shipping on orders over $50</span> | 
+        <a href="#" onclick="switchLang('en')">EN</a> / <a href="#" onclick="switchLang('kh')">KH</a>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#" id="nav-logo">TUTU MATCHA</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="#">Shop</a>
+                <a class="nav-link" href="#">Process</a>
+                <a class="nav-link" href="#">Wholesale</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section d-flex align-items-center">
+        <div class="container text-center">
+            <h1 id="hero-title">Elevate Your Ritual</h1>
+            <p id="hero-desc" class="lead">Ceremonial grade matcha sourced directly from Uji, Japan.</p>
+            <a href="#shop" class="btn btn-outline-dark px-5 py-3 mt-3">SHOP COLLECTION</a>
+        </div>
+    </header>
+
+    <section id="shop" class="container my-5 py-5">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?q=80&w=800" class="img-fluid" alt="Matcha Can">
+                    <div class="mt-3">
+                        <h3>Uji Reserve</h3>
+                        <p class="text-muted">$32.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1582718194302-444a7454226a?q=80&w=800" class="img-fluid" alt="Matcha Tools">
+                    <div class="mt-3">
+                        <h3>The Starter Kit</h3>
+                        <p class="text-muted">$55.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
